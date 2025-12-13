@@ -28,7 +28,7 @@ main{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 25px;
+    padding: 25px 0;
 }
 
 .header__title{
@@ -36,13 +36,11 @@ font-weight: 800;
 font-size: 24px;
 line-height: 100%;
 color: white;
-padding-left: 45px;
 }
 
 .header__right{
     display: flex;
     gap: 10px;
-    padding-right: 40px;
     justify-content: end;
     align-items: center;
 }
@@ -57,15 +55,13 @@ color: white;
 }
 
 .hero{
-    padding: 48px;
-    margin-left: 20px;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
 }
 
 .hero__container{
-    width: 465px;
+    width: 480px;
     background-color: #2B3844;
     display: flex;
     gap: 25px;
@@ -86,61 +82,58 @@ color: white;
 margin: 19px 0 19px ;
 }
 
+
+
 .hero__filter__by__region{
     background-color: #2B3844;
     display: flex;
     gap: 25px;
-    padding: 18px 24px 18px 24px;
+    padding: 18px 30px 18px 30px;
     border-radius: 5px;
-}
-
-.hero__title__h2{
 font-weight: 400;
 font-size: 14px;
 line-height: 20px;
 color: white;
+
 }
 
-.regions{
-    background-color: #2B3844;
-    border-radius: 5px;
-    width: 185px;
-    margin-left: 83%;
-    position: relative;
-    bottom: 45px;
-    z-index: 1;
-}
-
-
-.region{
-font-weight: 400;
-font-size: 14px;
-color: white;
-line-height: 20px;
-padding-left: 24px;
-}
 
 
 
 .card{
     width: 100%;
-    padding-left: 65px;
+    display: flex;
+    justify-content: center;
 }
 
 .card__container{
     width: 100%;
-    max-width: 1400px;
+    max-width: 1440px;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     position: relative;
-    bottom: 85px;
     gap: 35px;
 }
 
+
+.card__countries{
+background-color: #2B3844;
+display: flex;
+flex-direction: column;
+gap: 1rem;
+overflow: hidden;
+border-radius: 5px;
+}
 .card__countries__title{
-    width: 264px;
-    height: 155px;
-    background-color: #2B3844;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+
+.flag__images{
+    width: 100%;
 }
 
 .card__title__germany__h1{
@@ -148,9 +141,6 @@ font-weight: 800;
 font-size: 18px;
 line-height: 26px;
 color: white;
-position: relative;
-bottom: 5px;
-margin-left: 24px;
 }
 
 .card__title__population__p{
@@ -158,8 +148,6 @@ font-weight: 600;
 font-size: 14px;
 line-height: 16px;
 color: white;
-margin-top: 16px;
-margin-left: 24px;
 }
 
 .card__span{
@@ -173,8 +161,6 @@ font-weight: 600;
 font-size: 14px;
 line-height: 16px;
 color: white;
-margin-top: 8px;
-margin-left: 24px;
 }
 
 .card__span__region{
@@ -190,8 +176,7 @@ font-weight: 600;
 font-size: 14px;
 line-height: 16px;
 color: white;
-margin-top: 8px;
-margin-left: 24px;
+
 }
 
 .card__capital{
